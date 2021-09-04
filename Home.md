@@ -17,7 +17,12 @@ Uno de los programas a desarrollar deberá hacerlo de forma secuencial y el otro
 
 Desarrollo
 
+Secuencial
+Para este proceso se manejo realizar los calculo mediante un análisis secuencial, con esto refiriéndonos a llevar un solo camino para resolver todo el proceso. Esto genero que se llegara aun resultado satisfactorio pero a su vez dándonos un tiempo final de "0.415000" segundos. Esto es un resultado correcto pero al momento de cambiar la forma de ejecutar se mostraron los efectos de manera inmediata
+
+Paralelo
+Al utilizar este método se busca que los proceso se realicen al mismo tiempo ocasionando que tengamos múltiples operaciones ocurriendo al mismo tiempo con la finalidad de obtener un resultado ideal a menos tiempo. Al realizar el programa se obtuvo un tiempo final de "0.178000" segundos. Comparándolo con el anterior se nota una gran diferencia y podemos ver como es que esta arquitectura nos da mejores resultados.
 
 Conclusión 
 
-
+Puedo afirmar que se a comprobado la efectividad de realizar múltiples procesos en paralelo y porque es importante implmentar esta funcionalidad si queremos mejorar nuestro tiempos de desempeño
