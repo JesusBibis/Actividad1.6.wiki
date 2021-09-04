@@ -25,4 +25,4 @@ Al utilizar este método se busca que los proceso se realicen al mismo tiempo oc
 
 Conclusión 
 
-Puedo afirmar que se a comprobado la efectividad de realizar múltiples procesos en paralelo y porque es importante implmentar esta funcionalidad si queremos mejorar nuestro tiempos de desempeño
+Puedo afirmar que se a comprobado la efectividad de realizar múltiples procesos en paralelo y porque es importante implementar esta funcionalidad si queremos mejorar nuestro tiempos de desempeño
